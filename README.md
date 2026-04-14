@@ -1,0 +1,2 @@
+# my-start
+Learning javascript
